@@ -1,0 +1,12 @@
+C8JH Virtual Lab 0.1.0
+https://github.com/hellocheng37/C8JHVirtualLab/blob/main/README.md
+
+Qt 6.8.3 — Qt Core, Gui, Widgets, Concurrent and the macOS platform plugin.
+Copyright The Qt Company Ltd. and other contributors.
+These dynamically linked libraries are distributed under LGPL version 3.
+The GNU LGPL and GPL texts are included in this directory.
+Qt Base source: https://download.qt.io/archive/qt/6.8/6.8.3/submodules/qtbase-everywhere-src-6.8.3.tar.xz
+
+
+Hardware documentation belongs to the respective publishers.
+Document sources: https://github.com/hellocheng37/C8JHVirtualLab/blob/main/assets/help/library.json

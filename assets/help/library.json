@@ -1,0 +1,184 @@
+[
+  {
+    "group": "实验箱",
+    "title": "DVCC-C8JH 操作知识册",
+    "publisher": "上电、拨码、接线和时序操作",
+    "file": "guide.html",
+    "url": ""
+  },
+  {
+    "group": "实验箱",
+    "title": "计算机组成原理实验系统",
+    "publisher": "原始专利说明书 · CN2658874Y",
+    "file": "CN2658874Y.pdf",
+    "url": "https://patentimages.storage.googleapis.com/37/7a/e8/46d2743a16df9f/CN2658874Y.pdf"
+  },
+  {
+    "group": "逻辑与时序",
+    "title": "SN74LS245",
+    "publisher": "Texas Instruments · 八路三态总线收发器",
+    "file": "SN74LS245.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74ls245.pdf"
+  },
+  {
+    "group": "逻辑与时序",
+    "title": "SN74LS273",
+    "publisher": "Texas Instruments · 八位寄存器",
+    "file": "SN74LS273.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74ls273.pdf"
+  },
+  {
+    "group": "逻辑与时序",
+    "title": "SN74LS374",
+    "publisher": "Texas Instruments · 带三态输出的八位寄存器",
+    "file": "SN74LS374.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74ls374.pdf"
+  },
+  {
+    "group": "逻辑与时序",
+    "title": "SN74LS161A",
+    "publisher": "Texas Instruments · 同步二进制计数器",
+    "file": "SN74LS161A.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74ls161a.pdf"
+  },
+  {
+    "group": "逻辑与时序",
+    "title": "SN74LS175",
+    "publisher": "Texas Instruments · 四路 D 触发器",
+    "file": "SN74LS175.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74ls175.pdf"
+  },
+  {
+    "group": "逻辑与时序",
+    "title": "SN74LS74A",
+    "publisher": "Texas Instruments · 双 D 触发器",
+    "file": "SN74LS74A.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74ls74a.pdf"
+  },
+  {
+    "group": "逻辑与时序",
+    "title": "SN74LS157",
+    "publisher": "Texas Instruments · 四路二选一数据选择器",
+    "file": "SN74LS157.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74ls157.pdf"
+  },
+  {
+    "group": "逻辑与时序",
+    "title": "SN74LS139A",
+    "publisher": "Texas Instruments · 双二至四译码器",
+    "file": "SN74LS139A.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74ls139a.pdf"
+  },
+  {
+    "group": "逻辑与时序",
+    "title": "SN74HC08",
+    "publisher": "Texas Instruments · 四组二输入与门",
+    "file": "SN74HC08.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74hc08.pdf"
+  },
+  {
+    "group": "逻辑与时序",
+    "title": "NE555",
+    "publisher": "Texas Instruments · 定时器",
+    "file": "NE555.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/ne555.pdf"
+  },
+  {
+    "group": "逻辑与时序",
+    "title": "SN74LS123",
+    "publisher": "Texas Instruments · 可重触发单稳态",
+    "file": "SN74LS123.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74ls123.pdf"
+  },
+  {
+    "group": "逻辑与时序",
+    "title": "SN74LS299",
+    "publisher": "Texas Instruments · 八位通用移位寄存器",
+    "file": "SN74LS299.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74ls299.pdf"
+  },
+  {
+    "group": "逻辑与时序",
+    "title": "SN74LS181",
+    "publisher": "Texas Instruments · 算术逻辑单元",
+    "file": "SN74LS181.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/sn54ls181.pdf"
+  },
+  {
+    "group": "存储器",
+    "title": "UT6264C",
+    "publisher": "Utron · 8K × 8 SRAM",
+    "file": "UT6264C.pdf",
+    "url": "https://cdn-reichelt.de/documents/datenblatt/A300/UT6264.PDF"
+  },
+  {
+    "group": "存储器",
+    "title": "Intel 2816",
+    "publisher": "Intel · EEPROM 控制存储器",
+    "file": "Intel-2816.pdf",
+    "url": "https://ethw-images.s3.us-east-va.perf.cloud.ovh.us/ethw/e/ea/MEMO-data_2816.pdf"
+  },
+  {
+    "group": "存储器",
+    "title": "IDT7132",
+    "publisher": "Renesas / IDT · 双端口 SRAM",
+    "file": "IDT7132.pdf",
+    "url": "https://www.renesas.com/en/document/dst/713242-datasheet?r=13409"
+  },
+  {
+    "group": "外设与扩展",
+    "title": "8253",
+    "publisher": "Intel · 可编程定时器",
+    "file": "8253.pdf",
+    "url": "https://www.futurlec.com/Datasheet/80Series/8253.pdf"
+  },
+  {
+    "group": "外设与扩展",
+    "title": "8259A",
+    "publisher": "Intel · 可编程中断控制器",
+    "file": "8259A.pdf",
+    "url": "https://pdos.csail.mit.edu/6.828/2018/readings/hardware/8259A.pdf"
+  },
+  {
+    "group": "外设与扩展",
+    "title": "8255A",
+    "publisher": "Intel · 可编程并行接口",
+    "file": "8255A.pdf",
+    "url": "https://www.mfa-8085.de/wp-content/uploads/2026/08/Datenblatt_8255A.pdf"
+  },
+  {
+    "group": "外设与扩展",
+    "title": "82C55A（8255A 兼容）",
+    "publisher": "Renesas / Intersil · 并行接口",
+    "file": "82C55A.pdf",
+    "url": "https://www.renesas.com/en/document/dst/82c55a-datasheet?r=496461"
+  },
+  {
+    "group": "外设与扩展",
+    "title": "ADC0809",
+    "publisher": "Texas Instruments · 模数转换器",
+    "file": "ADC0809.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/adc0808-n.pdf"
+  },
+  {
+    "group": "外设与扩展",
+    "title": "DAC0832",
+    "publisher": "National Semiconductor · 数模转换器",
+    "file": "DAC0832.pdf",
+    "url": "https://ece-classes.usc.edu/ee459/library/datasheets/DAC0830.pdf"
+  },
+  {
+    "group": "外设与扩展",
+    "title": "MAX232CPE",
+    "publisher": "Analog Devices / Maxim · RS-232 收发器",
+    "file": "Maxim-MAX232.pdf",
+    "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/max220-max249.pdf"
+  },
+  {
+    "group": "外设与扩展",
+    "title": "EPM240 / MAX II",
+    "publisher": "Altera · MAX II 器件手册",
+    "file": "MAX-II.pdf",
+    "url": "https://theretroweb.com/chip/documentation/max2-mii5v1-662e9a0b7b30a125081678.pdf"
+  }
+]

@@ -1,0 +1,72 @@
+name: Build Apple Silicon
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mac:
+    runs-on: macos-15
+    timeout-minutes: 25
+    env:
+      MACOSX_DEPLOYMENT_TARGET: '13.0'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install Qt
+        run: |
+          test "$(uname -m)" = arm64
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install -q aqtinstall
+          "$RUNNER_TEMP/venv/bin/aqt" install-qt mac desktop 6.8.3 clang_64 -O "$RUNNER_TEMP/qt" --archives qtbase
+          echo "$RUNNER_TEMP/qt/6.8.3/macos/bin" >> "$GITHUB_PATH"
+          echo "C8JH_QT_ROOT=$RUNNER_TEMP/qt/6.8.3/macos" >> "$GITHUB_ENV"
+      - name: Compile and test
+        run: |
+          cmake -S . -B build -DCMAKE_PREFIX_PATH="$C8JH_QT_ROOT" -DCMAKE_OSX_ARCHITECTURES=arm64 -DCMAKE_BUILD_TYPE=Release
+          cmake --build build --parallel 3
+          ctest --test-dir build --output-on-failure
+      - name: Bundle and verify
+        run: |
+          cd build
+          app=C8JHVirtualLab.app
+          exe="$app/Contents/MacOS/C8JHVirtualLab"
+          macdeployqt "$app" -verbose=1
+          mkdir -p "$app/Contents/Resources/licenses"
+          cp ../mac-licenses/* "$app/Contents/Resources/licenses/"
+          find "$app/Contents" -type f -print0 | while IFS= read -r -d '' f; do
+            if file "$f" | grep -q "Mach-O"; then
+              if [[ "$(lipo -archs "$f")" == *x86_64* ]]; then
+                lipo "$f" -thin arm64 -output "$f.arm"
+                mv "$f.arm" "$f"
+                chmod +x "$f"
+              fi
+              test "$(lipo -archs "$f")" = arm64
+            fi
+          done
+          test -f "$app/Contents/PlugIns/platforms/libqcocoa.dylib"
+          test -f "$app/Contents/Resources/C8JH_Experiment_Manual.pdf"
+          codesign --force --deep --sign - "$app"
+          codesign --verify --deep --strict --verbose=2 "$app"
+          test "$(lipo -archs "$exe")" = arm64
+          otool -L "$exe"
+          vtool -show-build "$exe"
+          mv "$RUNNER_TEMP/qt" "$RUNNER_TEMP/qt-away"
+          ditto -c -k --keepParent "$app" ../C8JHVirtualLab-macOS-arm64.zip
+          shasum -a 256 ../C8JHVirtualLab-macOS-arm64.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: C8JHVirtualLab-macOS-arm64
+          path: C8JHVirtualLab-macOS-arm64.zip
+          compression-level: 0
+          retention-days: 3
+      - name: Test deployed app
+        run: |
+          mkdir smoke
+          python3 -c 'import os, subprocess, sys; sys.exit(subprocess.run(["build/C8JHVirtualLab.app/Contents/MacOS/C8JHVirtualLab","--smoke-test",os.path.abspath("smoke")],timeout=150).returncode)'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: smoke/*.png
+          retention-days: 2

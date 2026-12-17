@@ -1,0 +1,3 @@
+[submodule "references/upstream/DvccSimulationEnvironment"]
+	path = references/upstream/DvccSimulationEnvironment
+	url = https://github.com/HarleyEhrich/DvccSimulationEnvironment.git
